@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>BMI Calculator</h1>
+    <p>Calculate your Body Mass Index and find out how healthy you are</p>
+    <form action="bmiCheck" method="post">
+        <p>
+            <label for="weight"> Weight in Kilogram </label> <br>
+            <input type="number" id="weight" name="weight" required>
+        </p>
+        <p>
+            <label for="height"> Height in Meter (to 2 decimal places) </label> <br>
+            <input type="number" id="height" name="height" step="0.01" required>
+        </p>
+        <p>
+            <label for="gender">
+                <input type="radio" value="M" name="gender" class="gender" required>
+                Male
+            </label>
+            <label for="gender">
+                <input type="radio" value="F" name="gender" class="gender" required>
+                Female
+            </label>
+        </p>
+        <br>
+        <button type="submit">Calculate BMI</button>
+    </form>
+</body>
+</html>
